@@ -24,7 +24,7 @@ and make data-driven retention decisions.
 | Attrition Rate | 16.1% |
 | Total Employees | 1.47K |
 | Avg Satisfaction Score | 2.74 |
-| Total Work-Life Balance | 4K |
+| Total Work-Life Balance | 2.76 |
 | Total Monthly Income | 51,340 |
 
 ---
